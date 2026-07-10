@@ -4,6 +4,8 @@ A custom 8-bit hashing algorithm implemented entirely in MIPS Assembly, built fo
 
 The algorithm combines byte-wise XOR mixing with a polynomial substitution function, following a per-student personalized specification (unique polynomial and initial vector). The implementation uses **only base MIPS instructions** — no pseudo-instructions or extended instruction formats — as required by the assignment.
 
+> 📅 Originally completed December 2024 (CSE212s, Junior Year) — uploaded to GitHub retroactively.
+
 ## Overview
 
 Given a numeric input, the program:
